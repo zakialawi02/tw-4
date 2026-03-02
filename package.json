@@ -1,0 +1,36 @@
+{
+  "name": "tw-4",
+  "version": "1.0.0",
+  "description": "Tailwind CSS 4.1.13",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx tailwindcss -i ./src/css/input.css -o ./public/css/style.css --watch",
+    "build": "npx tailwindcss -i ./src/css/input.css -o ./public/css/style.css --minify"
+  },
+  "keywords": [
+    "landing-page",
+    "tailwindcss",
+    "html",
+    "css",
+    "static-site"
+  ],
+  "author": "zakialawi02",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/forms": "^0.5.10",
+    "@tailwindcss/typography": "^0.5.16",
+    "@tailwindcss/cli": "^4.1.13",
+    "tailwindcss": "^4.1.13"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zakialawi02/tw-4.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zakialawi02/tw-4/issues"
+  },
+  "homepage": "https://github.com/zakialawi02/tw-4#readme"
+}
